@@ -8,6 +8,7 @@ Ambient scenes for the Google TV Streamer, with Spotify playing in the backgroun
 | Fireplace | Four real fireplaces in 4K (brick fireplace, roaring logs, hearth with grate, wood stove), each a 5-minute seamless loop; crackles that never repeat |
 | Firebox | Straight into a brick firebox from free 4K footage, logs burning on the grate, nothing else |
 | Classic Fireplace | Dead straight into an old brick fireplace: three logs on an iron grate over glowing coals, the floor sooty with ash. Made in Gemini, then darkened, dirtied and enlarged to 4K here (`tools/fire/enlarge.py`) |
+| Classic Fireplace II | The same idea redone from a Nano Banana 3 still animated in Gemini: a deeper, wider firebox, three logs on an iron grate, ash and soot across the whole floor. Used as made, enlarged to 4K (`tools/fire/enlarge.py`) |
 | Bird Window | Birds heard in the yard today (from the bird board feed) fly in and perch on the branch |
 | Weather Window | Live Germantown sky: time of day, clouds, rain, snow, fog, with Sugarloaf on the horizon |
 | Thanksgiving | Golden-hour window, pumpkins and candles on the sill, leaves falling |
